@@ -1,0 +1,109 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.whychooseus-pg {
+  width: 1400px;
+  height: 625px;
+  margin: 0 auto;
+  background: url("../assets/Radon\ media\ background\ web\ 1.png");
+  display: flex;
+  align-items: center;
+}
+
+.whychooseus-pg-content {
+  width: 1249px;
+  height: 532px;
+  margin: 0 auto;
+  display: flex;
+  gap: 22px;
+}
+
+.left-side {
+  display: flex;
+  flex-direction: column;
+  width: 453px;
+  height: 141px;
+  gap: 24px;
+}
+
+.left-side button {
+  background-color: #cf0000;
+  color: #fff;
+  width: 159px;
+  height: 39px;
+  padding: 10px;
+  border: 0.5px solid black;
+}
+
+.left-side p {
+  width: 453px;
+  height: 78px;
+  color: #ffff;
+  font-family: Inter;
+  font-weight: 600;
+  font-style: Semi Bold;
+  font-size: 32px;
+  line-height: 100%;
+  letter-spacing: -2%;
+}
+
+.right-side {
+  display: flex;
+  flex-direction: column;
+  height: 532px;
+  width: 774px;
+  gap: 24px;
+}
+
+.right-side .top {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  width: 774px;
+}
+
+.right-side .bottom {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.right-side .content {
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  width: 375px;
+  height: 254px;
+  gap: 16px;
+  padding: 46px 20px;
+}
+
+.right-side .content img {
+  height: 52px;
+  width: 52px;
+}
+
+.right-side .content h4 {
+  width: 323px;
+  height: 29px;
+  font-family: Inter;
+  font-weight: 600;
+  font-style: Semi Bold;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: -2%;
+}
+
+.right-side .content p {
+  width: 323px;
+  height: 54px;
+  font-family: Inter;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 18px;
+  line-height: 150%;
+  letter-spacing: -2%;
+}

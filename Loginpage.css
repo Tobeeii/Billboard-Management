@@ -1,0 +1,94 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.login-pg-content{
+    width: 1400px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.login-pg-content img{
+    width: 630px;
+    height: 1024px;
+}
+
+.login-pg-content .form{
+    position: absolute;
+    width: 686px;
+    top: 0px;
+    left: 657px;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 32px;
+    height: 414px;
+}
+
+.login-pg-content form{
+    width: 422px;
+    margin: 0 auto;
+    position: absolute;
+    top: 201px;
+    left: 132px;
+}
+
+.login-pg-content form h2{
+    text-align: center;
+}
+.login-pg-content form p{
+    text-align: center;
+}
+
+.login-pg-content .forms{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 8px;
+    width: 422px;
+}
+
+.login-pg-content .forms input{
+    height: 50px;
+    border: 0.5px solid black;
+    border-radius: 10px;
+}
+
+.login-pg-content .below{
+    margin-top: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.login-pg-content .below .forgot-password{
+    color: red;
+}
+
+.login-pg-content .form .login{
+    width: 422px;
+    height: 58px;
+    border-radius: 14px;
+    padding: 10px;
+    background-color: #3F1A84;
+    color: #fff;
+    margin-top: 10px;
+}
+
+.login-pg-content  .login-bottom{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px;
+    width:240px;
+    margin: 0 auto;
+}
+
+.login-pg-content .login-login{
+    color: #3F1A84;
+;
+}

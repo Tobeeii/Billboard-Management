@@ -1,0 +1,58 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.logo-pg{
+    width: 1400px;
+    height: 136px;
+    margin:30px auto;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 32px;
+    background-color: #fff;
+    
+
+}
+
+.logo-pg p{
+    text-align: center;
+}
+
+.logo-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 74px;
+    height: 80px;
+    align-items: center;
+}
+
+.logo-container .img-1{
+    height: 40px;
+}
+.logo-container .img-2{
+    width: 72px;
+    height: 40px;
+}
+.logo-container .img-3{
+    width: 105px;
+    height: 40px;
+}
+.logo-container .img-4{
+    width: 220px;
+    height: 40px;
+}
+.logo-container .img-5{
+    width: 169px;
+    height: 40px;
+}
+.logo-container .img-6{
+    width: 220px;
+    height: 40px;
+}
+.logo-container .img-7{
+    width: 80px;
+    height: 80px;
+}
